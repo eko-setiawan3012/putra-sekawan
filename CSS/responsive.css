@@ -1,0 +1,212 @@
+@media screen and (max-width : 922px) {
+    .input-cari .button-secondary {
+        width: 120px;
+        font-size: 14px;
+    }
+
+    .input-cari .button-primary {
+        font-size: 24px;
+    }
+
+    #rekomendasi {
+        margin-top: 100px;
+    }
+
+    .button-fitur {
+        width: 100%;
+    }
+
+    #contact h3 {
+        font-size: 30px;
+        width: 100%;
+    }
+
+    .card-contact {
+        width: 100%;
+        height: auto;
+        padding: 52px 48px;
+        margin-top: 42px;
+
+    }
+
+    .card-contact h2 {
+        font-size: 32px;
+        line-height: 42;
+        margin-bottom: 21px;
+    }
+
+
+    
+     
+}
+
+@media screen and (max-width:991px){
+
+    .container-navbar{
+
+        padding-left:20px;
+
+        padding-right:20px;
+    }
+
+    .navbar-collapse{
+
+        margin-top:18px;
+
+        background:#111;
+
+        padding:20px;
+
+        border-radius:20px;
+
+        border:1px solid rgba(212,175,55,0.12);
+    }
+
+    .hero-tagline h1{
+
+        font-size:46px;
+
+        line-height:58px;
+    }
+
+    .hero-tagline p{
+
+        width:100%;
+
+        font-size:16px;
+
+        line-height:30px;
+    }
+}
+
+
+
+
+
+
+@media screen and (max-width : 576px) {
+    .hero-tagline h1 {
+        line-height: 52px;
+    }
+
+.img-hero {
+    width: 75%;
+    height: auto;
+    }
+
+    h2 {
+        font-size: 34px;
+    }
+
+    .sub-title {
+        font-size: 16px;
+    }
+
+    .card-layanan {
+        margin: 15px 0;
+    }
+
+    #search h2 {
+        font-size: 42px;
+        line-height: 52px;  
+    }
+
+    #search p {
+    font-size: 18px;
+    line-height: 24px;
+   }
+    
+    .input-cari .button-secondary {
+    width: 50%;
+    height: 60px;
+    border-radius: 0;
+    }
+
+    .input-cari .button-primary {
+    height: 60px;
+    width: 30%;
+    font-size: 20px;
+    border-radius: 0 0 10px 0;
+    }
+
+    .input-cari .form-control {
+        height: 60px !important;
+    }
+
+}
+
+@media screen and (max-width : 350px) {
+
+}
+
+
+@keyframes waPulse{
+
+    0%{
+        transform:scale(.8);
+        opacity:1;
+    }
+
+    100%{
+        transform:scale(1.4);
+        opacity:0;
+    }
+}
+
+@keyframes float{
+
+    0%{
+        transform:translateY(0px);
+    }
+
+    50%{
+        transform:translateY(-15px);
+    }
+
+    100%{
+        transform:translateY(0px);
+    }
+}
+
+/* ================= MOBILE ================= */
+
+@media(max-width:992px){
+
+    #hero{
+
+        text-align:center;
+
+        padding-top:120px;
+        padding-bottom:70px;
+    }
+
+    .hero-tagline h1{
+
+        font-size:48px;
+    }
+}    
+
+/* ================= GALERY ================= */
+
+@media(max-width:768px){
+
+    .section-heading{
+        font-size:42px;
+    }
+
+    .section-desc{
+        font-size:15px;
+        line-height:1.7;
+        padding:0 15px;
+    }
+
+    .premium-badge{
+        padding:10px 22px;
+    }
+
+    .premium-badge span{
+        font-size:12px;
+        letter-spacing:2px;
+    }
+
+}
